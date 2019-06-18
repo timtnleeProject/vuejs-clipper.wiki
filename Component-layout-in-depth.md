@@ -19,6 +19,17 @@ Let's start with the default behavior. When no ratio is set, the clipper will be
 
 Clip box's minimum width/height will affect by `minWidth` and `minHeight`.
 
-## With ratio
+## With the ratio
+
+When the ratio is set, notice that the clipper will be the same ratio as the clip box. 
+
+Clip box's init size only affected by `initWidth`. `initHeight` has no effect and it's calculated as `initWidth/ratio`.
+
+Also, the clip box's minimum size only affected by `minWidth`. `minHeight` has no effect and it's calculated as `minWidth/ratio`.
+
+## With the wrapRatio
+
+//...
+## With both ratio and wrapRatio
 
 //...
