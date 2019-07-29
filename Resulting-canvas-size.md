@@ -1,5 +1,7 @@
 # Resulting canvas size
 
+example: https://codepen.io/timtnlee/pen/gVaOrR
+
 ## Resizing causes a high-resolution result
 
 Upload an image that is 1920 x 1080 pixel, no scaling, the resulting clip canvas will be approximately 960 x 540.
