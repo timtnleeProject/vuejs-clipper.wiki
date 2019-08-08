@@ -21,7 +21,7 @@ this.$refs.clip({ wPixel: 500 })
 Set the maximum width of the resulting canvas to `500` pixel.
 
 ```javascript
-this.$refs.clip({ MaxWPixel: 500 })
+this.$refs.clip({ maxWPixel: 500 })
 ```
 
 ## Image type
